@@ -1,5 +1,5 @@
 {
- "v": 11,
+ "v": 12,
  "logo": "",
  "announce": {
   "on": true,
@@ -105,8 +105,17 @@
   ]
  ],
  "banners": {
-  "special": {
+  "daily": {
    "on": true,
+   "month": 12,
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgamlvyrBTrmnKjG1ryEY_olP2qn5QkpAbEjolgN48WZYMVkKngyebupu_7DuGIG7qCj_51b44T6ub_0s8pCi7YIKcDNpd6qNSIg8bN_O_Kexv9dUYVcubErQzktSK8BZh6VMnlMyZhQRi9bvjAjm47Nvf7XLoM1a02XcuXI63F1AfEEx8KhOPVyeoD21Q7/s2242/15771.png",
+   "label": "🇧🇩 FOUNTNEWS বিজয় দিনলিপি",
+   "desc": "১৯৭১ সালের এই দিনের বিশেষ ঘটনা, বীরত্বগাথা ও যুদ্ধাবস্থার দিনলিপি জানতে ক্লিক করুন।",
+   "btn": "দিনলিপি পড়ুন",
+   "link": "https://fountnews24.blogspot.com/p/victory-month.html?day={day}"
+  },
+  "special": {
+   "on": false,
    "from": "2026-12-01",
    "to": "2026-12-31",
    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-wUfOd-P-816VnNA5v2GodFWrc9bxh0_fF4nIXiyEiKgC44bnhUNveCCMNBpzb9mpbb5GVP5EC8PnjM8bsRBgDqkZZCTpjtCVP_LYi9qWdIAwZUCYa08hXrOCsABQMcs2zxTzoC1YeaanD0yrqqrdwUdCm5O1P11lnb6vKgMZ6q7SUA4VHgNFwildU1lG/s1600/15797.gif",
