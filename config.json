@@ -1,0 +1,113 @@
+{
+ "v": 2,
+ "logo": "",
+ "announce": {
+  "on": false,
+  "text": "",
+  "link": "",
+  "color": "#d80a19"
+ },
+ "show": {
+  "ticker": true,
+  "weather": true,
+  "tv": true,
+  "islam": true
+ },
+ "cats": [
+  [
+   "সর্বশেষ",
+   ""
+  ],
+  [
+   "জাতীয়",
+   "National"
+  ],
+  [
+   "আন্তর্জাতিক",
+   "World"
+  ],
+  [
+   "রাজনীতি",
+   "Politics"
+  ],
+  [
+   "অর্থ-বাণিজ্য",
+   "BUSINESS"
+  ],
+  [
+   "স্বাস্থ্য",
+   "Health"
+  ],
+  [
+   "ইসলাম",
+   "Islam"
+  ],
+  [
+   "তথ্যপ্রযুক্তি",
+   "SCIENCE & TECH"
+  ],
+  [
+   "আদালত",
+   "আদালত"
+  ],
+  [
+   "খেলা",
+   "Sports"
+  ],
+  [
+   "ভিডিও",
+   "Video"
+  ],
+  [
+   "মতামত",
+   "Opinion"
+  ]
+ ],
+ "footer": {
+  "about": "",
+  "editor": ""
+ },
+ "color": "#d80404",
+ "nav": [
+  [
+   "হোম",
+   "#/",
+   "⌂"
+  ],
+  [
+   "বিভাগ",
+   "#/categories",
+   "▦"
+  ],
+  [
+   "ই-পেপার",
+   "#/epaper",
+   "▤"
+  ],
+  [
+   "ইসলাম",
+   "#/islam",
+   "☾"
+  ],
+  [
+   "সেটিংস",
+   "#/settings",
+   "⚙"
+  ]
+ ],
+ "banners": {
+  "special": {
+   "on": false,
+   "from": "",
+   "to": "",
+   "img": "",
+   "text": "",
+   "link": ""
+  },
+  "slider": {
+   "on": false,
+   "sec": 4,
+   "items": []
+  }
+ }
+}
