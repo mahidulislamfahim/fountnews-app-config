@@ -1,11 +1,11 @@
 {
- "v": 10,
+ "v": 11,
  "logo": "",
  "announce": {
   "on": true,
   "text": "১৯৭১ সালের মহান মুক্তিযুদ্ধে জীবন উৎসর্গকারী সব বীর শহীদ ও মুক্তিযোদ্ধার প্রতি FountNews-এর বিনম্র শ্রদ্ধা।",
-  "link": "https://fountnews24.blogspot.com/p/victory-month.html?day=2",
-  "color": "#d80a19"
+  "link": "",
+  "color": "#000000"
  },
  "show": {
   "ticker": true,
