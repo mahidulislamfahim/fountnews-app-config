@@ -1,5 +1,5 @@
 {
- "v": 4,
+ "v": 5,
  "logo": "",
  "announce": {
   "on": true,
@@ -93,6 +93,10 @@
    "সেটিংস",
    "#/settings",
    "⚙"
+  ],
+  [
+   "বিজয় ৫৫",
+   "https://fountnews24.blogspot.com/p/victory-month.html?day=2"
   ]
  ],
  "banners": {
