@@ -38,7 +38,7 @@
  "stage": {
   "zoom": 1.45,
   "quality": "max",
-  "theme": "dark",
+  "theme": "light",
   "logo": ""
  },
  "ticker": {
@@ -52,7 +52,7 @@
   "bangla": true,
   "hijri": true,
   "slideSec": 5,
-  "digits": "bn",
+  "digits": "en",
   "bnOffset": 0,
   "hijriOffset": 0
  },
@@ -60,5 +60,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 4
+ "v": 5
 }
