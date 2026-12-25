@@ -1,5 +1,5 @@
 {
- "v": 16,
+ "v": 17,
  "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/s1088/15573.gif",
  "announce": {
   "on": false,
@@ -11,7 +11,7 @@
   "ticker": true,
   "weather": true,
   "tv": true,
-  "islam": true
+  "islam": false
  },
  "cats": [
   [
@@ -107,7 +107,7 @@
  ],
  "banners": {
   "daily": {
-   "on": true,
+   "on": false,
    "month": 12,
    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgamlvyrBTrmnKjG1ryEY_olP2qn5QkpAbEjolgN48WZYMVkKngyebupu_7DuGIG7qCj_51b44T6ub_0s8pCi7YIKcDNpd6qNSIg8bN_O_Kexv9dUYVcubErQzktSK8BZh6VMnlMyZhQRi9bvjAjm47Nvf7XLoM1a02XcuXI63F1AfEEx8KhOPVyeoD21Q7/s2242/15771.png",
    "label": "🇧🇩 FOUNTNEWS বিজয় দিনলিপি",
