@@ -20,7 +20,7 @@
  },
  "news": {
   "on": true,
-  "url": "https://www.btvlive.gov.bd/channel/BTV",
+  "url": "https://www.facebook.com/share/v/1McLGC7wdG/",
   "type": "auto",
   "title": "",
   "desc": ""
@@ -52,7 +52,7 @@
   "bangla": true,
   "hijri": true,
   "slideSec": 5,
-  "digits": "en",
+  "digits": "bn",
   "bnOffset": 0,
   "hijriOffset": 0
  },
@@ -60,5 +60,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 5
+ "v": 6
 }
