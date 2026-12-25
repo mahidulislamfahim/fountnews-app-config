@@ -16,11 +16,11 @@
   },
   "slideSec": 6,
   "stingerEverySec": 30,
-  "sound": true
+  "sound": false
  },
  "news": {
   "on": true,
-  "url": "https://www.facebook.com/share/v/1McLGC7wdG/",
+  "url": "https://www.btvlive.gov.bd/live/37f2df30-3edf-42f3-a2ee-6185002c841c/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8",
   "type": "auto",
   "title": "",
   "desc": ""
@@ -60,5 +60,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 6
+ "v": 7
 }
