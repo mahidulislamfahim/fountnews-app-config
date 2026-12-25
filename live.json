@@ -1,6 +1,6 @@
 {
  "breaking": {
-  "mode": "manual",
+  "mode": "off",
   "label": "TvBreaking",
   "maxHours": 5,
   "manual": {
@@ -12,7 +12,7 @@
     "📺 FountNews ওয়েবসাইটেও দেখুন লাইভ টিভি:",
     "https://fountnews24.blogspot.com/p/live.html"
    ],
-   "at": 1798176016714
+   "at": 1798176213406
   },
   "slideSec": 6,
   "stingerEverySec": 30,
@@ -49,8 +49,8 @@
  "datebox": {
   "on": true,
   "year": true,
-  "bangla": false,
-  "hijri": false,
+  "bangla": true,
+  "hijri": true,
   "slideSec": 5,
   "digits": "bn",
   "bnOffset": 0,
@@ -60,5 +60,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 3
+ "v": 4
 }
