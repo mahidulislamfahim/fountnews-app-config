@@ -1,12 +1,12 @@
 {
  "breaking": {
-  "mode": "auto",
+  "mode": "off",
   "label": "TvBreaking",
   "maxHours": 5,
   "manual": {
    "title": "",
    "updates": [],
-   "at": 1798175834982
+   "at": 1798175848565
   },
   "slideSec": 6,
   "stingerEverySec": 30,
@@ -54,5 +54,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 1
+ "v": 2
 }
