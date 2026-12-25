@@ -19,7 +19,7 @@
   "sound": false
  },
  "news": {
-  "on": true,
+  "on": false,
   "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
   "type": "auto",
   "title": "",
@@ -60,5 +60,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 8
+ "v": 9
 }
