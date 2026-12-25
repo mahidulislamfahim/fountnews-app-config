@@ -1,0 +1,58 @@
+{
+ "breaking": {
+  "mode": "auto",
+  "label": "TvBreaking",
+  "maxHours": 5,
+  "manual": {
+   "title": "",
+   "updates": [],
+   "at": 1798175834982
+  },
+  "slideSec": 6,
+  "stingerEverySec": 30,
+  "sound": false
+ },
+ "news": {
+  "on": false,
+  "url": "",
+  "type": "auto",
+  "title": "",
+  "desc": ""
+ },
+ "screens": {
+  "medina": {
+   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+   "name": "মসজিদে নববী (মদিনা)"
+  },
+  "makkah": {
+   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+   "name": "বাইতুল্লাহ শরীফ (মক্কা)"
+  }
+ },
+ "stage": {
+  "zoom": 1.45,
+  "quality": "max",
+  "theme": "dark",
+  "logo": ""
+ },
+ "ticker": {
+  "label": "obs",
+  "manual": [],
+  "speed": 110
+ },
+ "datebox": {
+  "on": true,
+  "year": true,
+  "bangla": true,
+  "hijri": true,
+  "slideSec": 5,
+  "digits": "bn",
+  "bnOffset": 0,
+  "hijriOffset": 0
+ },
+ "footer": {
+  "left": "ওয়েবসাইট: fountnews24.blogspot.com",
+  "right": "Facebook: facebook.com/FountNews"
+ },
+ "v": 1
+}
