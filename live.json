@@ -1,6 +1,6 @@
 {
  "breaking": {
-  "mode": "auto",
+  "mode": "off",
   "label": "Breaking",
   "maxHours": 0,
   "manual": {
@@ -12,7 +12,7 @@
     "📺 FountNews ওয়েবসাইটেও দেখুন লাইভ টিভি:",
     "https://fountnews24.blogspot.com/p/live.html"
    ],
-   "at": 1798319750288
+   "at": 1798320267554
   },
   "slideSec": 6,
   "stingerEverySec": 30,
@@ -27,7 +27,7 @@
   "location": "ওসমানী স্মৃতি মিলনায়তন, ঢাকা",
   "ratio": "4:3",
   "fit": "fill",
-  "zoom": 1,
+  "zoom": 1.3,
   "posX": 65,
   "posY": 50
  },
@@ -48,7 +48,7 @@
   "logo": ""
  },
  "announce": {
-  "on": true,
+  "on": false,
   "text": "📡 FountNews Live | সরাসরি সম্প্রচার\n\nপবিত্র মক্কা ও মদিনার দুই পবিত্র মসজিদের সরাসরি সম্প্রচারের পাশাপাশি গুরুত্বপূর্ণ জাতীয় সংবাদ, ব্রেকিং নিউজ ও রাষ্ট্রীয় বিশেষ অনুষ্ঠান সম্প্রচার করা হবে FountNews-এর এই লাইভে।\n\nবিশেষ আয়োজন শেষে আবার ফিরে আসবে মক্কা-মদিনার সরাসরি সম্প্রচার।\n\n📺 FountNews ওয়েবসাইটেও দেখুন লাইভ টিভি:\nhttps://fountnews24.blogspot.com/p/live.html\n\nসঙ্গে থাকুন FountNews-এর।",
   "speed": 90
  },
@@ -71,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 43
+ "v": 44
 }
