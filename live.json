@@ -25,7 +25,7 @@
   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
   "type": "auto",
   "location": "",
-  "ratio": "4:3",
+  "ratio": "16:9",
   "fit": "fill",
   "zoom": 1,
   "posX": 50,
@@ -71,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 18
+ "v": 19
 }
