@@ -18,12 +18,18 @@
   "stingerEverySec": 30,
   "sound": false
  },
+ "screen": {
+  "mode": "news"
+ },
  "news": {
-  "on": false,
   "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
   "type": "auto",
-  "title": "",
-  "desc": ""
+  "location": "",
+  "ratio": "16:9",
+  "fit": "fit",
+  "zoom": 1,
+  "posX": 50,
+  "posY": 50
  },
  "screens": {
   "medina": {
@@ -40,6 +46,11 @@
   "quality": "max",
   "theme": "light",
   "logo": ""
+ },
+ "announce": {
+  "on": false,
+  "text": "",
+  "speed": 90
  },
  "ticker": {
   "label": "obs",
@@ -60,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 11
+ "v": 12
 }
