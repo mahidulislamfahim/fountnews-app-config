@@ -24,7 +24,7 @@
  "news": {
   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
   "type": "auto",
-  "location": "সৌজন্যে : বিটিভি",
+  "location": "",
   "ratio": "4:3",
   "fit": "fill",
   "zoom": 1,
@@ -48,7 +48,7 @@
   "logo": ""
  },
  "announce": {
-  "on": false,
+  "on": true,
   "text": "📡 FountNews Live | সরাসরি সম্প্রচার\n\nপবিত্র মক্কা ও মদিনার দুই পবিত্র মসজিদের সরাসরি সম্প্রচারের পাশাপাশি গুরুত্বপূর্ণ জাতীয় সংবাদ, ব্রেকিং নিউজ ও রাষ্ট্রীয় বিশেষ অনুষ্ঠান সম্প্রচার করা হবে FountNews-এর এই লাইভে।\n\nবিশেষ আয়োজন শেষে আবার ফিরে আসবে মক্কা-মদিনার সরাসরি সম্প্রচার।\n\n📺 FountNews ওয়েবসাইটেও দেখুন লাইভ টিভি:\nhttps://fountnews24.blogspot.com/p/live.html\n\nসঙ্গে থাকুন FountNews-এর।",
   "speed": 90
  },
@@ -71,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 17
+ "v": 18
 }
