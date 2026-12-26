@@ -26,7 +26,7 @@
   "type": "auto",
   "location": "",
   "ratio": "16:9",
-  "fit": "fit",
+  "fit": "fill",
   "zoom": 1,
   "posX": 50,
   "posY": 50
@@ -71,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 12
+ "v": 13
 }
