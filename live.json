@@ -22,9 +22,9 @@
   "mode": "double"
  },
  "news": {
-  "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+  "url": "https://www.facebook.com/share/v/1EM65pPdE5/",
   "type": "auto",
-  "location": "",
+  "location": "ওসমানী স্মৃতি মিলনায়তন, ঢাকা",
   "ratio": "1:1",
   "fit": "fill",
   "zoom": 1,
@@ -71,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 25
+ "v": 26
 }
