@@ -19,7 +19,7 @@
   "sound": false
  },
  "screen": {
-  "mode": "news"
+  "mode": "double"
  },
  "news": {
   "url": "https://nkafmbewiff.gpcdn.net/tile_2/360p.m3u8",
@@ -71,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 54
+ "v": 55
 }
