@@ -44,7 +44,7 @@
  "stage": {
   "zoom": 1.45,
   "quality": "max",
-  "theme": "light",
+  "theme": "dark",
   "logo": ""
  },
  "announce": {
@@ -71,5 +71,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 66
+ "v": 67
 }
