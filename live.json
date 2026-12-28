@@ -40,12 +40,12 @@
  "stage": {
   "zoom": 1.22,
   "quality": "max",
-  "mobileLayout": "frame",
+  "mobileLayout": "overlay",
   "theme": "light",
   "logo": ""
  },
  "announce": {
-  "on": false,
+  "on": true,
   "text": "আড়াই বছর পর জনসমক্ষে শেখ হাসিনা | পেট্রাপোল সীমান্তে সংবাদ সম্মেলন করেছেন পলাতক প্রধানমন্ত্রী | বাংলাদেশে ফেরার ঘোষণা ঘিরে সীমান্তে ব্যাপক তৎপরতা | পেট্রাপোল-বেনাপোল সীমান্তে কড়া নিরাপত্তা |",
   "speed": 90
  },
@@ -68,5 +68,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 103
+ "v": 104
 }
