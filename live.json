@@ -15,7 +15,7 @@
   "sound": false
  },
  "screen": {
-  "mode": "double"
+  "mode": "news"
  },
  "news": {
   "url": "https://www.youtube.com/live/IzTmqZz0RXA?si=7hELu4_KVJ9dqqQ1",
@@ -68,5 +68,5 @@
   "left": "ওয়েবসাইট: fountnews24.blogspot.com",
   "right": "Facebook: facebook.com/FountNews"
  },
- "v": 102
+ "v": 103
 }
