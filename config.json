@@ -1,5 +1,5 @@
 {
- "v": 18,
+ "v": 19,
  "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/s1088/15573.gif",
  "announce": {
   "on": false,
@@ -116,7 +116,7 @@
    "link": "https://fountnews24.blogspot.com/p/victory-month.html?day={day}"
   },
   "special": {
-   "on": true,
+   "on": false,
    "from": "2026-12-30",
    "to": "2026-12-31",
    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDy8AvLU_jM0NDdX7VkJOr3wdsxcChYKjPRhfPVOytqw1vdT4tjbwx-Ru3kbCf9aZBxzIGcYnzLSni0TJ1eUXTtpHUqH7kjqQef6FYyq5MWrbrStCE-N4RczDJcpqd129UJA4DICFXLGTgGhMzX4siTvB1rmEFp6DAcwX3_2yiIcMtOxXLKJt9sy3gR2L-/s1200/38784.gif",
