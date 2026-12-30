@@ -1,5 +1,5 @@
 {
- "v": 19,
+ "v": 20,
  "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/s1088/15573.gif",
  "announce": {
   "on": false,
@@ -126,7 +126,20 @@
   "slider": {
    "on": false,
    "sec": 4,
-   "items": []
+   "items": [
+    [
+     "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju4Vx3L3cp2bv4QqEx1T97NNKRskUSRn8HAXPpRlM4ORKV3tmqtnja0KwqRzdlh4CQtLIi24r0k7l0JJHD4HUurxSZlVVOZ4GgpnAsuJUiQL3rAF1z4rbElzpmdhfb43nZeFpSl55jOzMP63q073QugaiE41SQKHKX2JC1LjBp0MhXNohMpelrdRsmYyI3/s1600/26213.jpg।",
+     ""
+    ],
+    [
+     "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisxAtuY_NH5PwgzGCaxUZcj00Ut1OV0YTy94BcBQ_o7UymS1Jt1aS_V_eK4lzw7xtOg_D9dXTfYWjMYXKTKOTsft_Hz1VPUojhq0tyDZO3BFiChXbWfUu0bu8t_6HR1JedkmBVInldPDPwTntOBVfNrxZhl2O6gYTgzi8SfVgo49OvRPNEa9wb4prwa8oP/w970-rw/1.png।",
+     ""
+    ],
+    [
+     "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY7zxe1G259geLLLVvlN4kxG2PZLjU0agPi5A7sTY6fbEkVU10p6_IvSPy0TUCBI9Ak2LklsyLIsSs5t9-X1nHtPSkcBAPCm6gC-TuNBSWWVEkIyv73zxPg44Nk15oK54xrT3ML0pOpQbS1vZj1wgAL6GWKgAn0b-AWVWGocjN-4YV-nZUBepWhFG-KQZM/s768-rw/6164.png।",
+     ""
+    ]
+   ]
   }
  }
 }
