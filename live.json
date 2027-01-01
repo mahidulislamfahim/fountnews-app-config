@@ -1,6 +1,6 @@
 {
   "v": 17,
-  "updatedAt": 1798787331484,
+  "updatedAt": 1798788202643,
   "screen": {
     "mode": "news"
   },
@@ -21,7 +21,7 @@
     }
   },
   "stage": {
-    "accent": "emerald",
+    "accent": "royal",
     "quality": "max",
     "gap": 16,
     "showBottomBar": true,
