@@ -1,6 +1,6 @@
 {
   "v": 17,
-  "updatedAt": 1798786981947,
+  "updatedAt": 1798787052769,
   "screen": {
     "mode": "news"
   },
@@ -72,8 +72,8 @@
     "text": "FountNews-এর সঙ্গে থাকার জন্য এবং আপনার মূল্যবান মতামত ও মন্তব্য জানানোর জন্য আন্তরিক কৃতজ্ঞতা। আপনাদের প্রতিটি মন্তব্য আমাদের কাছে গুরুত্বপূর্ণ। পাশে থাকুন, FountNews-এর সঙ্গে থাকুন।"
   },
   "footer": {
-    "left": "",
-    "right": ""
+    "left": "fountnews24.blogspot.com",
+    "right": "fb.com/FountNews"
   },
   "datebox": {
     "on": true,
