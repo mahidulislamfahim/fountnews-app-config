@@ -1,6 +1,6 @@
 {
   "v": 17,
-  "updatedAt": 1798785895585,
+  "updatedAt": 1798785971009,
   "screen": {
     "mode": "double"
   },
@@ -66,14 +66,14 @@
     "manual": []
   },
   "announce": {
-    "on": false,
+    "on": true,
     "label": "ঘোষণা",
     "speed": 90,
-    "text": ""
+    "text": "FountNews-এর সঙ্গে থাকার জন্য এবং আপনার মূল্যবান মতামত ও মন্তব্য জানানোর জন্য আন্তরিক কৃতজ্ঞতা। আপনাদের প্রতিটি মন্তব্য আমাদের কাছে গুরুত্বপূর্ণ। পাশে থাকুন, FountNews-এর সঙ্গে থাকুন।"
   },
   "footer": {
-    "left": "fountnews24.blogspot.com",
-    "right": "fb.com/FountNews"
+    "left": "",
+    "right": ""
   },
   "datebox": {
     "on": true,
