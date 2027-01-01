@@ -1,11 +1,11 @@
 {
   "v": 17,
-  "updatedAt": 1798786536397,
+  "updatedAt": 1798786685712,
   "screen": {
     "mode": "news"
   },
   "screens": {
-    "swap": false,
+    "swap": true,
     "pipMain": "makkah",
     "pipCorner": "br",
     "defaultAudio": "medina",
@@ -32,7 +32,7 @@
   },
   "news": {
     "on": true,
-    "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8",
+    "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
     "type": "hls",
     "location": "",
     "fit": "fill",
@@ -44,10 +44,10 @@
     "loop": true
   },
   "breaking": {
-    "mode": "auto",
+    "mode": "off",
     "label": "Breaking",
     "tagText": "ব্রেকিং নিউজ",
-    "credit": "সরাসরি সম্প্রচার • FountNews ডেস্ক",
+    "credit": "",
     "showUpdates": true,
     "maxHours": 0,
     "slideSec": 6,
