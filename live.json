@@ -1,6 +1,6 @@
 {
   "v": 17,
-  "updatedAt": 1798791563616,
+  "updatedAt": 1798791617318,
   "screen": {
     "mode": "double"
   },
@@ -44,10 +44,10 @@
     "loop": true
   },
   "breaking": {
-    "mode": "auto",
+    "mode": "off",
     "label": "Breaking",
     "tagText": "ব্রেকিং নিউজ",
-    "credit": "সরাসরি সম্প্রচার • FountNews ডেস্ক",
+    "credit": "",
     "showUpdates": true,
     "maxHours": 0,
     "slideSec": 6,
