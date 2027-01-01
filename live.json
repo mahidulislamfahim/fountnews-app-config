@@ -1,8 +1,8 @@
 {
   "v": 16,
-  "updatedAt": 1798784532618,
+  "updatedAt": 1798784747132,
   "screen": {
-    "mode": "double"
+    "mode": "news"
   },
   "screens": {
     "swap": false,
@@ -35,16 +35,16 @@
     "showName": false
   },
   "news": {
-    "on": false,
-    "url": "https://www.youtube.com/live/IzTmqZz0RXA?si=7hELu4_KVJ9dqqQ1",
-    "type": "youtube",
+    "on": true,
+    "url": "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/355ba051-9a60-48aa-adcf-5a6c64da8c5c/355ba051-9a60-48aa-adcf-5a6c64da8c5c_3_playlist.m3u8",
+    "type": "hls",
     "location": "পেট্রাপোল বর্ডার, পশ্চিমবঙ্গ, ভারত",
     "fit": "fill",
     "ratio": "4:3",
     "zoom": 1,
     "posX": 50,
     "posY": 50,
-    "muteWeb": true,
+    "muteWeb": false,
     "loop": true
   },
   "breaking": {
