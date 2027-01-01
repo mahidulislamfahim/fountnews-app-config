@@ -2,7 +2,7 @@
   "v": 16,
   "updatedAt": 1798784747132,
   "screen": {
-    "mode": "news"
+    "mode": "double"
   },
   "screens": {
     "swap": false,
@@ -38,7 +38,7 @@
     "on": true,
     "url": "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/355ba051-9a60-48aa-adcf-5a6c64da8c5c/355ba051-9a60-48aa-adcf-5a6c64da8c5c_3_playlist.m3u8",
     "type": "hls",
-    "location": "পেট্রাপোল বর্ডার, পশ্চিমবঙ্গ, ভারত",
+    "location": "",
     "fit": "fill",
     "ratio": "4:3",
     "zoom": 1,
@@ -48,7 +48,7 @@
     "loop": true
   },
   "breaking": {
-    "mode": "off",
+    "mode": "auto",
     "label": "Breaking",
     "tagText": "ব্রেকিং নিউজ",
     "credit": "সরাসরি সম্প্রচার • FountNews ডেস্ক",
@@ -72,10 +72,10 @@
     "manual": []
   },
   "announce": {
-    "on": true,
+    "on": false,
     "label": "ঘোষণা",
     "speed": 90,
-    "text": "আড়াই বছর পর জনসমক্ষে শেখ হাসিনা | পেট্রাপোল সীমান্তে সংবাদ সম্মেলন করেছেন পলাতক প্রধানমন্ত্রী | বাংলাদেশে ফেরার ঘোষণা ঘিরে সীমান্তে ব্যাপক তৎপরতা | পেট্রাপোল-বেনাপোল সীমান্তে কড়া নিরাপত্তা |"
+    "text": ""
   },
   "footer": {
     "left": "",
@@ -90,5 +90,10 @@
     "hijri": true,
     "bnOffset": 0,
     "hijriOffset": 0
+  },
+  "studio": {
+    "head": "",
+    "credit": "",
+    "color": "white"
   }
 }
