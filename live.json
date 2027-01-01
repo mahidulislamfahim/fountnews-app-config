@@ -1,8 +1,8 @@
 {
   "v": 17,
-  "updatedAt": 1798786115375,
+  "updatedAt": 1798786536397,
   "screen": {
-    "mode": "double"
+    "mode": "news"
   },
   "screens": {
     "swap": false,
@@ -31,8 +31,8 @@
     "siteName": "FountNews"
   },
   "news": {
-    "on": false,
-    "url": "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/355ba051-9a60-48aa-adcf-5a6c64da8c5c/355ba051-9a60-48aa-adcf-5a6c64da8c5c_3_playlist.m3u8",
+    "on": true,
+    "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8",
     "type": "hls",
     "location": "",
     "fit": "fill",
@@ -47,7 +47,7 @@
     "mode": "auto",
     "label": "Breaking",
     "tagText": "ব্রেকিং নিউজ",
-    "credit": "",
+    "credit": "সরাসরি সম্প্রচার • FountNews ডেস্ক",
     "showUpdates": true,
     "maxHours": 0,
     "slideSec": 6,
@@ -72,8 +72,8 @@
     "text": "FountNews-এর সঙ্গে থাকার জন্য এবং আপনার মূল্যবান মতামত ও মন্তব্য জানানোর জন্য আন্তরিক কৃতজ্ঞতা। আপনাদের প্রতিটি মন্তব্য আমাদের কাছে গুরুত্বপূর্ণ। পাশে থাকুন, FountNews-এর সঙ্গে থাকুন।"
   },
   "footer": {
-    "left": "",
-    "right": ""
+    "left": "fountnews24.blogspot.com",
+    "right": "fb.com/FountNews"
   },
   "datebox": {
     "on": true,
