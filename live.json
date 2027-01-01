@@ -1,6 +1,6 @@
 {
   "v": 16,
-  "updatedAt": 1798784416472,
+  "updatedAt": 1798784532618,
   "screen": {
     "mode": "double"
   },
@@ -48,21 +48,19 @@
     "loop": true
   },
   "breaking": {
-    "mode": "auto",
+    "mode": "off",
     "label": "Breaking",
     "tagText": "ব্রেকিং নিউজ",
     "credit": "সরাসরি সম্প্রচার • FountNews ডেস্ক",
-    "showUpdates": true,
+    "showUpdates": false,
     "maxHours": 0,
     "slideSec": 6,
     "stingerEverySec": 10,
     "sound": false,
     "manual": {
-      "title": "আড়াই বছর পর জনসমক্ষে পলাতক প্রধানমন্ত্রী শেখ হাসিনা",
+      "title": "",
       "credit": "",
-      "updates": [
-        "পেট্রাপোল সীমান্তে সংবাদ সম্মেলন করেছেন পলাতক প্রধানমন্ত্রী খুনি হাসিনা | বাংলাদেশে ফেরার ঘোষণা ঘিরে সীমান্তে ব্যাপক তৎপরতা | পেট্রাপোল-বেনাপোল সীমান্তে কড়া নিরাপত্তা |"
-      ],
+      "updates": [],
       "link": "",
       "at": 1798443790534
     }
@@ -80,8 +78,8 @@
     "text": "আড়াই বছর পর জনসমক্ষে শেখ হাসিনা | পেট্রাপোল সীমান্তে সংবাদ সম্মেলন করেছেন পলাতক প্রধানমন্ত্রী | বাংলাদেশে ফেরার ঘোষণা ঘিরে সীমান্তে ব্যাপক তৎপরতা | পেট্রাপোল-বেনাপোল সীমান্তে কড়া নিরাপত্তা |"
   },
   "footer": {
-    "left": "ওয়েবসাইট: fountnews24.blogspot.com",
-    "right": "Facebook: facebook.com/FountNews"
+    "left": "",
+    "right": ""
   },
   "datebox": {
     "on": true,
