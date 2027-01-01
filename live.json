@@ -44,7 +44,7 @@
     "loop": true
   },
   "breaking": {
-    "mode": "off",
+    "mode": "auto",
     "label": "Breaking",
     "tagText": "ব্রেকিং নিউজ",
     "credit": "",
@@ -55,7 +55,7 @@
     "manual": {
       "title": "",
       "credit": "",
-      "updates": [],
+      "updates": "",
       "at": 1798443790534
     }
   },
@@ -63,7 +63,8 @@
     "title": "শিরোনাম",
     "label": "News",
     "speed": 110,
-    "manual": []
+    "manual": "",
+    "on": true
   },
   "announce": {
     "on": true,
@@ -84,5 +85,9 @@
     "hijri": true,
     "bnOffset": 0,
     "hijriOffset": 0
-  }
+  },
+  "studio": {
+    "head": ""
+  },
+  "hijri": "0"
 }
