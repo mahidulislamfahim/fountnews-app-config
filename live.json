@@ -1,6 +1,6 @@
 {
   "v": 17,
-  "updatedAt": 1798787052769,
+  "updatedAt": 1798787151672,
   "screen": {
     "mode": "news"
   },
@@ -21,7 +21,7 @@
     }
   },
   "stage": {
-    "accent": "bbc",
+    "accent": "aljazeera",
     "quality": "max",
     "gap": 16,
     "showBottomBar": true,
