@@ -1,8 +1,8 @@
 {
   "v": 17,
-  "updatedAt": 1798788202643,
+  "updatedAt": 1798789626562,
   "screen": {
-    "mode": "news"
+    "mode": "double"
   },
   "screens": {
     "swap": false,
@@ -31,7 +31,7 @@
     "siteName": "FountNews"
   },
   "news": {
-    "on": true,
+    "on": false,
     "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8",
     "type": "hls",
     "location": "",
