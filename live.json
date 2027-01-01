@@ -1,6 +1,6 @@
 {
-  "v": 16,
-  "updatedAt": 1798784747132,
+  "v": 17,
+  "updatedAt": 1798785895585,
   "screen": {
     "mode": "double"
   },
@@ -8,7 +8,7 @@
     "swap": false,
     "pipMain": "makkah",
     "pipCorner": "br",
-    "defaultAudio": "off",
+    "defaultAudio": "medina",
     "medina": {
       "name": "মসজিদে নববী (মদিনা)",
       "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
@@ -21,21 +21,17 @@
     }
   },
   "stage": {
-    "accent": "cnnturk",
-    "theme": "light",
+    "accent": "bbc",
     "quality": "max",
-    "gap": 6,
-    "showTopBar": true,
+    "gap": 16,
     "showBottomBar": true,
     "showLiveBadge": true,
     "liveBadgeText": "LIVE",
     "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/w1600/15573.gif",
-    "siteName": "FountNews",
-    "siteSlogan": "তথ্যের স্বচ্ছ ঝর্ণাধারা",
-    "showName": false
+    "siteName": "FountNews"
   },
   "news": {
-    "on": true,
+    "on": false,
     "url": "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/355ba051-9a60-48aa-adcf-5a6c64da8c5c/355ba051-9a60-48aa-adcf-5a6c64da8c5c_3_playlist.m3u8",
     "type": "hls",
     "location": "",
@@ -56,12 +52,10 @@
     "maxHours": 0,
     "slideSec": 6,
     "stingerEverySec": 10,
-    "sound": false,
     "manual": {
       "title": "",
       "credit": "",
       "updates": [],
-      "link": "",
       "at": 1798443790534
     }
   },
@@ -78,8 +72,8 @@
     "text": ""
   },
   "footer": {
-    "left": "",
-    "right": ""
+    "left": "fountnews24.blogspot.com",
+    "right": "fb.com/FountNews"
   },
   "datebox": {
     "on": true,
@@ -90,10 +84,5 @@
     "hijri": true,
     "bnOffset": 0,
     "hijriOffset": 0
-  },
-  "studio": {
-    "head": "",
-    "credit": "",
-    "color": "white"
   }
 }
