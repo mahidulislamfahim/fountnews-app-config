@@ -1,6 +1,6 @@
 {
   "v": 17,
-  "updatedAt": 1798787151672,
+  "updatedAt": 1798787209364,
   "screen": {
     "mode": "news"
   },
@@ -21,7 +21,7 @@
     }
   },
   "stage": {
-    "accent": "aljazeera",
+    "accent": "emerald",
     "quality": "max",
     "gap": 16,
     "showBottomBar": true,
