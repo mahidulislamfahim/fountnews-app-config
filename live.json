@@ -1,13 +1,13 @@
 {
  "breaking": {
-  "mode": "auto",
+  "mode": "off",
   "style": "gold",
   "label": "Breaking",
   "maxHours": 0,
   "manual": {
    "title": "",
    "updates": [],
-   "at": 1798443790534
+   "at": 1798890094882
   },
   "slideSec": 6,
   "stingerEverySec": 10,
@@ -71,5 +71,5 @@
   "left": "fountnews24.blogspot.com",
   "right": "fb.com/FountNews"
  },
- "v": 29
+ "v": 30
 }
