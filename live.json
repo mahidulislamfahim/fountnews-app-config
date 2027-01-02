@@ -23,7 +23,7 @@
   "fit": "fill",
   "zoom": 1.45,
   "posX": 50,
-  "posY": 36
+  "posY": 8
  },
  "screens": {
   "medina": {
@@ -65,5 +65,5 @@
   "left": "fountnews24.blogspot.com",
   "right": "fb.com/FountNews"
  },
- "v": 21
+ "v": 22
 }
