@@ -14,7 +14,7 @@
   "sound": false
  },
  "screen": {
-  "mode": "news"
+  "mode": "double"
  },
  "news": {
   "url": "https://live.livetvstream.co.uk/LS-63503-3/index.m3u8",
@@ -71,5 +71,5 @@
   "left": "fountnews24.blogspot.com",
   "right": "fb.com/FountNews"
  },
- "v": 27
+ "v": 28
 }
