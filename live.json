@@ -1,74 +1,69 @@
 {
-  "breaking": {
-    "mode": "auto",
-    "label": "Breaking",
-    "maxHours": 0,
-    "manual": {
-      "title": "",
-      "updates": "",
-      "at": 1798443790534
-    },
-    "slideSec": 6,
-    "stingerEverySec": 10,
-    "sound": false
+ "breaking": {
+  "mode": "auto",
+  "label": "Breaking",
+  "maxHours": 0,
+  "manual": {
+   "title": "",
+   "updates": [],
+   "at": 1798443790534
   },
-  "screen": {
-    "mode": "news"
+  "slideSec": 6,
+  "stingerEverySec": 10,
+  "sound": false
+ },
+ "screen": {
+  "mode": "news"
+ },
+ "news": {
+  "url": "https://live.livetvstream.co.uk/LS-63503-3/index.m3u8",
+  "type": "hls",
+  "location": "",
+  "ratio": "4:3",
+  "fit": "fill",
+  "zoom": 1.45,
+  "posX": 50,
+  "posY": 50
+ },
+ "screens": {
+  "medina": {
+   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+   "name": "মসজিদে নববী (মদিনা)"
   },
-  "news": {
-    "url": "https://live.livetvstream.co.uk/LS-63503-3/index.m3u8",
-    "type": "hls",
-    "location": "",
-    "ratio": "4:3",
-    "fit": "fill",
-    "zoom": 1,
-    "posX": 50,
-    "posY": 50
-  },
-  "screens": {
-    "medina": {
-      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
-      "name": "মসজিদে নববী (মদিনা)"
-    },
-    "makkah": {
-      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
-      "name": "বাইতুল্লাহ শরীফ (মক্কা)"
-    }
-  },
-  "stage": {
-    "zoom": 1.45,
-    "quality": "max",
-    "theme": "dark",
-    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/w1600/15573.gif"
-  },
-  "announce": {
-    "on": false,
-    "text": "FountNews-এর সঙ্গে থাকার জন্য এবং আপনার মূল্যবান মতামত ও মন্তব্য জানানোর জন্য আন্তরিক কৃতজ্ঞতা। আপনাদের প্রতিটি মন্তব্য আমাদের কাছে গুরুত্বপূর্ণ। পাশে থাকুন, FountNews-এর সঙ্গে থাকুন।",
-    "speed": 90
-  },
-  "ticker": {
-    "label": "News",
-    "manual": "",
-    "speed": 110,
-    "on": true
-  },
-  "datebox": {
-    "on": true,
-    "year": true,
-    "bangla": true,
-    "hijri": true,
-    "slideSec": 5,
-    "digits": "bn",
-    "bnOffset": 0,
-    "hijriOffset": 0
-  },
-  "footer": {
-    "left": "fountnews24.blogspot.com",
-    "right": "fb.com/FountNews"
-  },
-  "v": 18,
-  "studio": {
-    "head": ""
-  },
-  "hijri": "0"
+  "makkah": {
+   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+   "name": "বাইতুল্লাহ শরীফ (মক্কা)"
+  }
+ },
+ "stage": {
+  "zoom": 1.45,
+  "quality": "max",
+  "theme": "dark",
+  "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/w1600/15573.gif"
+ },
+ "announce": {
+  "on": false,
+  "text": "FountNews-এর সঙ্গে থাকার জন্য এবং আপনার মূল্যবান মতামত ও মন্তব্য জানানোর জন্য আন্তরিক কৃতজ্ঞতা। আপনাদের প্রতিটি মন্তব্য আমাদের কাছে গুরুত্বপূর্ণ। পাশে থাকুন, FountNews-এর সঙ্গে থাকুন।",
+  "speed": 90
+ },
+ "ticker": {
+  "label": "News",
+  "manual": [],
+  "speed": 110
+ },
+ "datebox": {
+  "on": true,
+  "year": true,
+  "bangla": true,
+  "hijri": true,
+  "slideSec": 5,
+  "digits": "bn",
+  "bnOffset": 0,
+  "hijriOffset": 0
+ },
+ "footer": {
+  "left": "fountnews24.blogspot.com",
+  "right": "fb.com/FountNews"
+ },
+ "v": 19
 }
