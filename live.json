@@ -1,93 +1,69 @@
 {
-  "v": 17,
-  "updatedAt": 1798791617318,
-  "screen": {
-    "mode": "double"
+ "breaking": {
+  "mode": "auto",
+  "label": "Breaking",
+  "maxHours": 0,
+  "manual": {
+   "title": "",
+   "updates": [],
+   "at": 1798443790534
   },
-  "screens": {
-    "swap": false,
-    "pipMain": "makkah",
-    "pipCorner": "br",
-    "defaultAudio": "medina",
-    "medina": {
-      "name": "মসজিদে নববী (মদিনা)",
-      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
-      "zoom": 1.22
-    },
-    "makkah": {
-      "name": "বাইতুল্লাহ শরীফ (মক্কা)",
-      "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
-      "zoom": 1.22
-    }
+  "slideSec": 6,
+  "stingerEverySec": 10,
+  "sound": false
+ },
+ "screen": {
+  "mode": "double"
+ },
+ "news": {
+  "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8",
+  "type": "hls",
+  "location": "",
+  "ratio": "4:3",
+  "fit": "fill",
+  "zoom": 1,
+  "posX": 50,
+  "posY": 50
+ },
+ "screens": {
+  "medina": {
+   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
+   "name": "মসজিদে নববী (মদিনা)"
   },
-  "stage": {
-    "accent": "royal",
-    "quality": "max",
-    "gap": 16,
-    "showBottomBar": true,
-    "showLiveBadge": false,
-    "liveBadgeText": "LIVE",
-    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/w1600/15573.gif",
-    "siteName": "FountNews"
-  },
-  "news": {
-    "on": false,
-    "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8",
-    "type": "hls",
-    "location": "",
-    "fit": "fill",
-    "ratio": "4:3",
-    "zoom": 1,
-    "posX": 50,
-    "posY": 50,
-    "muteWeb": false,
-    "loop": true
-  },
-  "breaking": {
-    "mode": "auto",
-    "label": "Breaking",
-    "tagText": "ব্রেকিং নিউজ",
-    "credit": "",
-    "showUpdates": true,
-    "maxHours": 0,
-    "slideSec": 6,
-    "stingerEverySec": 10,
-    "manual": {
-      "title": "",
-      "credit": "",
-      "updates": "",
-      "at": 1798443790534
-    }
-  },
-  "ticker": {
-    "title": "শিরোনাম",
-    "label": "News",
-    "speed": 110,
-    "manual": "",
-    "on": true
-  },
-  "announce": {
-    "on": false,
-    "label": "ঘোষণা",
-    "speed": 90,
-    "text": "FountNews-এর সঙ্গে থাকার জন্য এবং আপনার মূল্যবান মতামত ও মন্তব্য জানানোর জন্য আন্তরিক কৃতজ্ঞতা। আপনাদের প্রতিটি মন্তব্য আমাদের কাছে গুরুত্বপূর্ণ। পাশে থাকুন, FountNews-এর সঙ্গে থাকুন।"
-  },
-  "footer": {
-    "left": "fountnews24.blogspot.com",
-    "right": "fb.com/FountNews"
-  },
-  "datebox": {
-    "on": true,
-    "slideSec": 5,
-    "digits": "bn",
-    "year": true,
-    "bangla": true,
-    "hijri": true,
-    "bnOffset": 0,
-    "hijriOffset": 0
-  },
-  "studio": {
-    "head": ""
-  },
-  "hijri": "0"
+  "makkah": {
+   "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+   "name": "বাইতুল্লাহ শরীফ (মক্কা)"
+  }
+ },
+ "stage": {
+  "zoom": 1.45,
+  "quality": "max",
+  "theme": "dark",
+  "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpnv-9RnzR9T1eQ6r3UJKi0Q8zYVQWKLrASdF8T-BkpUxeJyjeTGTNV5KLtvBe2rbZ3sQwe6YZ3BUpo-gmQhUcwNL_BXLL1MWbE4qup3x7x4mpgHlWNFYEqZC2-LQ5qRFHzfssuYSoEHcAHB64TIJMQL2GAHtsma-Vf1Zgk8f6an54oFJA_s0rUQRxE7ob/w1600/15573.gif"
+ },
+ "announce": {
+  "on": false,
+  "text": "FountNews-এর সঙ্গে থাকার জন্য এবং আপনার মূল্যবান মতামত ও মন্তব্য জানানোর জন্য আন্তরিক কৃতজ্ঞতা। আপনাদের প্রতিটি মন্তব্য আমাদের কাছে গুরুত্বপূর্ণ। পাশে থাকুন, FountNews-এর সঙ্গে থাকুন।",
+  "speed": 90
+ },
+ "ticker": {
+  "label": "News",
+  "manual": [],
+  "speed": 110
+ },
+ "datebox": {
+  "on": true,
+  "year": true,
+  "bangla": true,
+  "hijri": true,
+  "slideSec": 5,
+  "digits": "bn",
+  "bnOffset": 0,
+  "hijriOffset": 0
+ },
+ "footer": {
+  "left": "fountnews24.blogspot.com",
+  "right": "fb.com/FountNews"
+ },
+ "v": 18
 }
